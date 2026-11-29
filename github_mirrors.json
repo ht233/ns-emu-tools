@@ -10,7 +10,7 @@
   },
   "counts": {
     "download": 15,
-    "raw": 5
+    "raw": 6
   },
   "download": [
     {
@@ -125,6 +125,13 @@
       "url": "https://wget.la/https://raw.githubusercontent.com",
       "region": "香港 1",
       "description": "[中国香港、中国台湾、日本、美国等]（CDN 不固定） - 该公益加速源由 [ucdn.me] 提供\n\n - 缓存：无（或很短）",
+      "source_array": "raw_url"
+    },
+    {
+      "kind": "raw",
+      "url": "https://hk.gh-proxy.org/https://raw.githubusercontent.com",
+      "region": "香港 2",
+      "description": "[中国香港] - 该公益加速源由 [gh-proxy.com] 提供\n\n - 缓存：有（官方注明 2 小时）",
       "source_array": "raw_url"
     },
     {
